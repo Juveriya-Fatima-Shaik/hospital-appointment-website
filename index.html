@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MediCare Hospital - Book doctor appointments online quickly and easily.">
+    <title>MediCare Hospital | Appointment Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">✚</span>
+                <span>MediCare</span>
+            </a>
+
+            <nav class="navbar">
+                <a href="#home">Home</a>
+                <a href="#doctors">Doctors</a>
+                <a href="#services">Services</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#appointment" class="nav-btn">Book Appointment</a>
+            </nav>
+
+            <button class="menu-btn" aria-label="Open menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="hero-badge">Trusted Healthcare Since 1998</span>
+
+                    <h1>
+                        Your Health,
+                        <span>Our Priority.</span>
+                    </h1>
+
+                    <p>
+                        Get quality healthcare from experienced doctors and
+                        specialists. Book your hospital appointment quickly,
+                        safely, and conveniently.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#appointment" class="btn primary-btn">
+                            Book an Appointment
+                        </a>
+
+                        <a href="#doctors" class="btn secondary-btn">
+                            Find a Doctor
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <strong>25+</strong>
+                            <span>Years Experience</span>
+                        </div>
+
+                        <div class="stat">
+                            <strong>100+</strong>
+                            <span>Expert Doctors</span>
+                        </div>
+
+                        <div class="stat">
+                            <strong>50K+</strong>
+                            <span>Happy Patients</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-icon">🩺</div>
+                    <h3>Quality Healthcare</h3>
+                    <p>
+                        Professional medical care with modern facilities
+                        and compassionate doctors.
+                    </p>
+
+                    <div class="doctor-availability">
+                        <span class="status-dot"></span>
+                        Doctors Available Today
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Appointment Section -->
+        <section class="appointment-section" id="appointment">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>APPOINTMENT</span>
+                    <h2>Book Your Appointment</h2>
+                    <p>
+                        Schedule a consultation with one of our experienced
+                        healthcare professionals.
+                    </p>
+                </div>
+
+                <form class="appointment-form">
+
+                    <div class="form-group">
+                        <label for="patient-name">Full Name</label>
+                        <input
+                            type="text"
+                            id="patient-name"
+                            name="patient-name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Department</label>
+                        <select id="department" name="department" required>
+                            <option value="">Select Department</option>
+                            <option value="cardiology">Cardiology</option>
+                            <option value="neurology">Neurology</option>
+                            <option value="orthopedics">Orthopedics</option>
+                            <option value="dermatology">Dermatology</option>
+                            <option value="pediatrics">Pediatrics</option>
+                            <option value="gynecology">Gynecology</option>
+                            <option value="general-medicine">General Medicine</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="doctor">Select Doctor</label>
+                        <select id="doctor" name="doctor" required>
+                            <option value="">Select Doctor</option>
+                            <option value="dr-sarah">Dr. Sarah Williams</option>
+                            <option value="dr-james">Dr. James Anderson</option>
+                            <option value="dr-emily">Dr. Emily Johnson</option>
+                            <option value="dr-michael">Dr. Michael Brown</option>
+                            <option value="dr-olivia">Dr. Olivia Davis</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointment-date">Preferred Date</label>
+                        <input
+                            type="date"
+                            id="appointment-date"
+                            name="appointment-date"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointment-time">Preferred Time</label>
+                        <select id="appointment-time" name="appointment-time" required>
+                            <option value="">Select Time</option>
+                            <option value="09:00">09:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="02:00">02:00 PM</option>
+                            <option value="03:00">03:00 PM</option>
+                            <option value="04:00">04:00 PM</option>
+                            <option value="05:00">05:00 PM</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="Describe your concern (optional)"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn primary-btn">
+                        Confirm Appointment
+                    </button>
+
+                </form>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>OUR SERVICES</span>
+                    <h2>Healthcare You Can Trust</h2>
+                    <p>
+                        Comprehensive medical services designed around
+                        your health and wellbeing.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-icon">❤️</div>
+                        <h3>Cardiology</h3>
+                        <p>
+                            Expert diagnosis and treatment for heart and
+                            cardiovascular conditions.
+                        </p>
+                        <a href="#appointment">Book Consultation →</a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🧠</div>
+                        <h3>Neurology</h3>
+                        <p>
+                            Specialized care for neurological disorders
+                            and nervous system conditions.
+                        </p>
+                        <a href="#appointment">Book Consultation →</a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🦴</div>
+                        <h3>Orthopedics</h3>
+                        <p>
+                            Complete treatment for bones, joints, muscles,
+                            and mobility problems.
+                        </p>
+                        <a href="#appointment">Book Consultation →</a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">👶</div>
+                        <h3>Pediatrics</h3>
+                        <p>
+                            Caring healthcare services for babies, children,
+                            and teenagers.
+                        </p>
+                        <a href="#appointment">Book Consultation →</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctors Section -->
+        <section class="doctors-section" id="doctors">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>OUR DOCTORS</span>
+                    <h2>Meet Our Specialists</h2>
+                    <p>
+                        Experienced professionals dedicated to providing
+                        exceptional medical care.
+                    </p>
+                </div>
+
+                <div class="doctors-grid">
+
+                    <article class="doctor-card">
+                        <div class="doctor-image">
+                            <span>👩‍⚕️</span>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-specialty">Cardiologist</span>
+                            <h3>Dr. Sarah Williams</h3>
+                            <p>15+ Years Experience</p>
+                            <a href="#appointment" class="doctor-btn">
+                                Book Appointment
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card">
+                        <div class="doctor-image">
+                            <span>👨‍⚕️</span>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-specialty">Neurologist</span>
+                            <h3>Dr. James Anderson</h3>
+                            <p>18+ Years Experience</p>
+                            <a href="#appointment" class="doctor-btn">
+                                Book Appointment
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card">
+                        <div class="doctor-image">
+                            <span>👩‍⚕️</span>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-specialty">Pediatrician</span>
+                            <h3>Dr. Emily Johnson</h3>
+                            <p>12+ Years Experience</p>
+                            <a href="#appointment" class="doctor-btn">
+                                Book Appointment
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card">
+                        <div class="doctor-image">
+                            <span>👨‍⚕️</span>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-specialty">Orthopedic Surgeon</span>
+                            <h3>Dr. Michael Brown</h3>
+                            <p>20+ Years Experience</p>
+                            <a href="#appointment" class="doctor-btn">
+                                Book Appointment
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container about-content">
+
+                <div class="about-text">
+                    <span class="section-label">ABOUT MEDICARE</span>
+
+                    <h2>
+                        Caring For You,
+                        Every Step Of The Way.
+                    </h2>
+
+                    <p>
+                        MediCare Hospital is committed to providing
+                        high-quality healthcare with advanced medical
+                        technology and a patient-first approach.
+                    </p>
+
+                    <p>
+                        Our team of experienced doctors, nurses, and
+                        healthcare professionals work together to make
+                        every patient's experience safe, comfortable,
+                        and positive.
+                    </p>
+
+                    <div class="about-features">
+
+                        <div class="feature">
+                            <span>✓</span>
+                            <div>
+                                <h4>Experienced Doctors</h4>
+                                <p>Qualified medical professionals.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <span>✓</span>
+                            <div>
+                                <h4>Modern Facilities</h4>
+                                <p>Advanced healthcare technology.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <span>✓</span>
+                            <div>
+                                <h4>24/7 Emergency Care</h4>
+                                <p>Healthcare support when you need it.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-card-icon">🏥</div>
+                    <h3>25+ Years of Excellence</h3>
+                    <p>
+                        Providing trusted healthcare to thousands of
+                        families with compassion and dedication.
+                    </p>
+
+                    <div class="working-hours">
+                        <h4>Hospital Hours</h4>
+                        <p>Monday - Saturday: 8:00 AM - 8:00 PM</p>
+                        <p>Emergency Services: 24/7</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>CONTACT US</span>
+                    <h2>We're Here To Help</h2>
+                    <p>
+                        Have a question? Get in touch with our healthcare team.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Our Location</h3>
+                        <p>
+                            123 Healthcare Avenue,<br>
+                            New Delhi, India
+                        </p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p>
+                            +91 98765 43210<br>
+                            +91 11 4567 8900
+                        </p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email Us</h3>
+                        <p>
+                            info@medicarehospital.com<br>
+                            appointments@medicarehospital.com
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-icon">✚</span>
+                    <span>MediCare</span>
+                </a>
+
+                <p>
+                    Quality healthcare, compassionate service,
+                    and better health for everyone.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#doctors">Doctors</a>
+                <a href="#services">Services</a>
+                <a href="#appointment">Appointments</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Hospital</h4>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#appointment">Book Appointment</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Emergency</h4>
+                <p>24/7 Emergency Support</p>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 MediCare Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
